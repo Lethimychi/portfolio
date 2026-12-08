@@ -12,7 +12,7 @@ import { profile } from "@/data/profile";
 import { cn } from "@/lib/utils";
 import { HiddenBug } from "@/components/bug-hunt/bug-hunt";
 
-const ROLES = ["Software Testing Engineer", "QA/QC Engineer", "Manual & API Tester", "Playwright Automation", "SQL Data Validator"];
+const ROLES = ["QA Engineer", "QA/QC Engineer", "Manual & API Tester", "Playwright Automation", "AI-assisted Testing"];
 
 const HERO_HIGHLIGHTS: {
   id: string;

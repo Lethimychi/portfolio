@@ -14,19 +14,20 @@ export type ExperienceEntry = {
 export const experience: ExperienceEntry[] = [
   {
     id: "teanis",
-    company: "Teanis Technology and Solutions JSC",
+    company: "Teanis Technology and Solutions Joint Stock Company",
     role: "QA/QC Engineer",
     period: "Oct 2025 — Present",
     location: "Ho Chi Minh City, Vietnam",
     type: "Full-time",
     logoUrl: "/teanis-mark.png",
     summary:
-      "QA for three products in Agile/Scrum teams — two B2B portals for Data Center operations and sales (LWS, LWSn), and a multi-platform indoor navigation app (Position Tracking).",
+      "Independently managed end-to-end testing across Web and Mobile (iOS/Android) projects: LWS Portal, LWSn Portal, Position Tracking, and Santa Pocket.",
     highlights: [
-      "Test complex Request, Permission, and multi-step Approval workflows — Permit to Work, Cross Connect, Remote Hand, and Access Requests.",
-      "Validate role-based access, margin-based pricing, and approval rules across the Singapore and Malaysia markets.",
-      "Verify API and database data with Postman and PostgreSQL, supporting releases from TST through Production.",
-      "Automate smoke and regression tests with Playwright (TypeScript), using AI tools for scripting and edge-case analysis.",
+      "Analyzed business requirements and designed and executed 4,200+ test cases covering Functional, Integration, Regression, E2E, UAT, and Security Testing.",
+      "Performed API testing with Postman and database validation with SQL (PostgreSQL) to verify business logic, data consistency, and access permissions.",
+      "Developed Playwright automation scripts in TypeScript for Smoke and Regression Testing.",
+      "Built and maintained reusable AI Skills and Agents for test case generation and repetitive QA workflows; reviewed AI-generated outputs and proposed iterative improvements.",
+      "Managed the defect lifecycle, release validation, and regression testing across TST → STG → UAT → Production environments.",
     ],
     tech: [
       "Playwright",
@@ -35,7 +36,7 @@ export const experience: ExperienceEntry[] = [
       "PostgreSQL (DBeaver)",
       "GitLab",
       "Chrome DevTools",
-      "AI Tools",
+      "AI Skills & Agents",
     ],
   },
   {
@@ -47,19 +48,12 @@ export const experience: ExperienceEntry[] = [
     type: "Full-time",
     logoUrl: "/itbee-mark.png",
     summary:
-      "QA for Adex Digital Advertising, a web platform for selling media and advertising campaigns.",
+      "QC for Adex Digital Advertising — a web platform for Digital Advertising / Media Sales.",
     highlights: [
-      "Tested Booking → Campaign → Contract workflows end to end.",
-      "Verified Google Maps integration — locations, markers, filtering, and screen selection — for accurate media placement.",
-      "Worked with BAs and developers on fix verification, regression, and release validation.",
+      "Executed 400+ test cases across Booking → Campaign → Contract workflows, identifying 70+ functional/UI defects.",
+      "Tested Google Maps integration — locations, markers, filtering, and screen selection — ensuring accurate campaign/media placement.",
+      "Collaborated with BA and Developers to verify fixes and support regression and release validation.",
     ],
-    tech: [
-      "Jira",
-      "Postman",
-      "Swagger",
-      "PostgreSQL (DBeaver)",
-      "Google Maps",
-      "Chrome DevTools",
-    ],
+    tech: ["Jira", "Google Maps", "Chrome DevTools"],
   },
 ];

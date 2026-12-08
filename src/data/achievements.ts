@@ -12,52 +12,51 @@ export type Achievement = {
 
 export const achievements: Achievement[] = [
   {
-    id: "five-industries",
-    title: "Onboarded Into Five Different Industries",
+    id: "four-domains",
+    title: "Tested Across Four Domains",
     description:
-      "Tested production systems across Indoor Navigation, Media/Ad Sales, E-commerce, CRM, and AI/Computer Vision — learning each domain's rules well enough to test it, not just click through it.",
+      "CRM, Indoor Navigation, Digital Advertising, and E-commerce — across Web, Mobile (iOS/Android), and Admin applications.",
     year: "Mar 2025 — Present",
     icon: Globe2,
   },
   {
-    id: "sole-qa-owner",
-    title: "Owned QA Across 20+ Sprints",
+    id: "end-to-end-ownership",
+    title: "Independent End-to-End Testing",
     description:
-      "Owned QA for LWS (15+ sprints) and LWSn (6 sprints) — complex B2B Data Center and Sales platforms — plus Position Tracking across iOS/Android, Web, and Admin, from test planning through release sign-off.",
-    year: "Mar 2025 — Present",
+      "Independently managed end-to-end testing across Web and Mobile projects at Teanis, with 4,200+ test cases covering Functional, Integration, Regression, E2E, UAT, and Security Testing.",
+    year: "Oct 2025 — Present",
     icon: Users2,
   },
-
   {
     id: "toolchain",
-    title: "One Tester, Full Toolchain",
+    title: "Testing Across Every Layer",
     description:
-      "Move fluidly between Postman/Swagger for API testing, DBeaver for PostgreSQL/MySQL validation, and Jira/GitLab for defect tracking — no handoffs needed between testing layers.",
+      "Postman for API testing, SQL (PostgreSQL) for data consistency and access permissions, and Jira/GitLab for defect tracking — covering UI, API, and database.",
     year: "Mar 2025 — Present",
     icon: Wrench,
   },
   {
-    id: "release-stability",
-    title: "Zero Critical Regression Defects",
+    id: "release-validation",
+    title: "Release Validation Across Environments",
     description:
-      "Validated Position Tracking releases across TST → STG → UAT → Production with zero critical regression defects reaching core business flows.",
-    year: "Mar 2025 — Present",
+      "Managed defect lifecycle, release validation, and regression testing across TST → STG → UAT → Production environments.",
+    year: "Oct 2025 — Present",
     icon: ShieldCheck,
   },
   {
-    id: "dual-skill-growth",
-    title: "Growing Manual and Automation Skills in Parallel",
+    id: "ai-skills",
+    title: "Reusable AI Skills and Agents",
     description:
-      "Manual testing stays my core strength, and I automate smoke and regression tests with Playwright (TypeScript) — using ChatGPT, Claude, and Codex to speed up script development, scenario generation, and edge-case analysis.",
-    year: "Mar 2025 — Present",
+      "Built and maintained AI Skills and Agents for test case generation and repetitive QA workflows, reviewing AI-generated outputs and proposing iterative improvements to accuracy and efficiency.",
+    year: "Oct 2025 — Present",
     icon: Repeat,
   },
   {
-    id: "security-mindset",
-    title: "Non-Functional Testing Beyond the Checklist",
+    id: "defect-finding",
+    title: "70+ Defects Found at Adex",
     description:
-      "Go beyond the functional test cases to consider security, performance, load, accessibility testing...not just to check a box, but to catch issues that could impact users or the business.",
-    year: "Mar 2025 — Present",
+      "Executed 400+ test cases across Booking → Campaign → Contract workflows and identified 70+ functional/UI defects.",
+    year: "Mar 2025 — Oct 2025",
     icon: Bug,
   },
 ];

@@ -7,8 +7,8 @@ export const contentType = "image/png";
 
 const STATS = [
   { value: "4,800+", label: "test cases" },
-  { value: "145+", label: "defects found" },
-  { value: "20+", label: "sprints owned" },
+  { value: "95+", label: "defects reported" },
+  { value: "2", label: "years in QA" },
 ];
 
 const CHECKS = ["Manual & API testing", "SQL data validation", "Playwright automation"];

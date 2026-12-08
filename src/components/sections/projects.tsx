@@ -33,7 +33,7 @@ export function Projects() {
           ))}
         </StaggerGroup>
 
-        <StaggerGroup className="mt-6 grid gap-6 lg:grid-cols-3">
+        <StaggerGroup className="mt-6 grid gap-6 lg:grid-cols-2">
           {compact.map((project) => (
             <StaggerItem key={project.id}>
               <CompactCard project={project} />

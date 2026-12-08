@@ -10,22 +10,22 @@ const PILLARS = [
   {
     icon: Microscope,
     title: "Prevention over detection",
-    description: "I shift quality left — reviewing specs and edge cases before code is written, not after it ships.",
+    description: "I start from requirement analysis (BRD, SRS, User Stories) to catch gaps and edge cases before they become defects.",
   },
   {
     icon: Repeat,
     title: "Automation where it counts",
-    description: "I automate smoke and regression checks with Playwright so they don't rely on someone re-running them every release.",
+    description: "I automate smoke and regression checks with Playwright (TypeScript) so they don't rely on manual re-runs every release.",
   },
   {
     icon: Layers,
     title: "Full-stack visibility",
-    description: "From UI to API to database — I validate quality at every layer, not just what's on screen.",
+    description: "From UI to API to database — Postman and SQL validation of business logic, data consistency, and access permissions.",
   },
   {
     icon: Users2,
     title: "Engineering collaboration",
-    description: "QA works best embedded with developers — I pair on root cause, not just report symptoms.",
+    description: "I work closely with BAs and developers on fix verification, regression, and release validation in Agile/Scrum teams.",
   },
 ];
 

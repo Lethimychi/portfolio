@@ -20,17 +20,14 @@ export const projects: Project[] = [
     platform: "Web · Admin",
     period: "Oct 2025 — Present",
     summary:
-      "Enterprise Data Center and Colocation platform for Singapore customers — CRM, facility operations, physical access, and permit-to-work in one system.",
+      "Data Center / B2B Customer Lifecycle platform: customer onboarding, quotes, sales orders, and service renewals, plus online service requests.",
     scope: [
-      "Request, Permission & multi-step Approval workflows — Permit to Work, Cross Connect, Remote Hand, Access Requests",
-      "Role-based and facility-based access control",
+      "Customer onboarding, quotes, sales orders, and service renewals",
+      "Online service requests with permission and approval workflows",
       "API and database validation with Postman and PostgreSQL",
     ],
     tech: ["Postman", "PostgreSQL", "GitLab", "Chrome DevTools"],
-    results: [
-      { label: "Test cases", value: "2,000+" },
-      { label: "Sprints owned", value: "15+" },
-    ],
+    results: [{ label: "Test cases", value: "2,000+" }],
     size: "large",
   },
   {
@@ -40,18 +37,14 @@ export const projects: Project[] = [
     platform: "Web · Admin",
     period: "Oct 2025 — Present",
     summary:
-      "Multi-market Network Facility and B2B Sales platform serving Singapore and Malaysia.",
+      "Facility Network / B2B Sales platform: Lead-to-Order with pricing and margin-based approval, delivery, service reporting, renewal/termination, plus customer management.",
     scope: [
-      "End-to-end Lead → Quote → Sales Order → Delivery → Renewal/Termination",
-      "Margin-based pricing, approval rules, and role/data permissions",
-      "Document traceability, API/DB validation, and regression",
+      "Lead-to-Order with pricing and margin-based approval",
+      "Delivery, service reporting, and renewal/termination",
+      "Customer management, API/DB validation, and regression",
     ],
     tech: ["Postman", "PostgreSQL", "GitLab", "Chrome DevTools"],
-    results: [
-      { label: "Test cases", value: "1,500+" },
-      { label: "Sprints owned", value: "6" },
-      { label: "Markets", value: "SG · MY" },
-    ],
+    results: [{ label: "Test cases", value: "1,500+" }],
     size: "large",
   },
   {
@@ -61,25 +54,30 @@ export const projects: Project[] = [
     platform: "iOS/Android · Web · Admin",
     period: "Oct 2025 — Present",
     summary:
-      "Multi-platform indoor navigation and location-based services app, tested from requirements through production release.",
+      "Indoor Navigation / Location-Based Services: real-time indoor positioning, floor maps, and wayfinding.",
     scope: [
-      "Real-time positioning, floor transitions, and indoor wayfinding",
+      "Real-time indoor positioning, floor maps, and wayfinding",
       "Smoke and regression automation with Playwright (TypeScript)",
-      "AI-assisted script development and edge-case analysis",
+      "Release validation across TST → STG → UAT → Production",
     ],
-    tech: [
-      "Playwright",
-      "TypeScript",
-      "Postman",
-      "PostgreSQL",
-      "GitLab",
-      "Chrome DevTools",
+    tech: ["Playwright", "TypeScript", "Postman", "PostgreSQL", "GitLab"],
+    results: [{ label: "Test cases", value: "700+" }],
+    size: "compact",
+  },
+  {
+    id: "santa-pocket",
+    title: "Santa Pocket — E-commerce / Order Fulfillment",
+    role: "QA/QC Engineer",
+    platform: "Web · Mobile",
+    period: "Oct 2025 — Present",
+    summary:
+      "E-commerce / Order Fulfillment & Payment: shipment, goods receiving, order processing, and payment integrations.",
+    scope: [
+      "Shipment, goods receiving, and order processing",
+      "Payment integrations — MoMo, VNPay, PayMe, Payoo",
     ],
-    results: [
-      { label: "Test cases", value: "700+" },
-      { label: "Defects found", value: "50+" },
-      { label: "Critical regressions", value: "0" },
-    ],
+    tech: ["Postman", "PostgreSQL", "Chrome DevTools"],
+    results: [{ label: "Payment gateways", value: "4" }],
     size: "compact",
   },
   {
@@ -89,13 +87,13 @@ export const projects: Project[] = [
     platform: "Web",
     period: "Mar 2025 — Oct 2025",
     summary:
-      "Quality assurance for a web-based digital advertising and media sales platform covering Booking → Campaign → Contract workflows and map-based media placement.",
+      "Digital Advertising / Media Sales web platform covering Booking → Campaign → Contract workflows and map-based media placement.",
     scope: [
       "Booking → Campaign → Contract workflows",
-      "Google Maps integration — locations, markers, filters, screen selection",
-      "API testing with Postman/Swagger and DB checks in PostgreSQL",
+      "Google Maps integration — locations, markers, filtering, screen selection",
+      "Fix verification, regression, and release validation with BA and Developers",
     ],
-    tech: ["Jira", "Postman", "Swagger", "PostgreSQL", "Google Maps"],
+    tech: ["Jira", "Google Maps"],
     results: [
       { label: "Test cases", value: "400+" },
       { label: "Defects found", value: "70+" },
@@ -104,16 +102,16 @@ export const projects: Project[] = [
   },
   {
     id: "cake-ecommerce",
-    title: "Cake E-commerce — Personal Project",
+    title: "E-Commerce Platform for Online Cake Ordering",
     role: "QA Tester",
     platform: "Web",
     period: "Apr 2025 — May 2025",
     summary:
-      "A web-based e-commerce platform for online cake ordering, payment, and order management.",
+      "Project: analyzed BRD/SRS and tested ordering, checkout, payment, and order management workflows.",
     scope: [
-      "End-to-end Login, Product, Cart, Checkout, and Order Management",
-      "Functional, UI/UX, Performance, and Security (OWASP ZAP) testing",
-      "Cross-browser via BrowserStack; automation with Selenium and Appium",
+      "Functional, UI/UX, E2E, Compatibility, Performance, and Security testing",
+      "Cross-browser testing with BrowserStack; security scanning with OWASP ZAP",
+      "Basic automation scripts using Selenium and Appium",
     ],
     tech: ["Selenium", "Appium", "BrowserStack", "OWASP ZAP", "Jira"],
     results: [
